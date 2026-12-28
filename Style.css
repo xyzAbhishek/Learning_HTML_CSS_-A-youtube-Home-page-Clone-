@@ -1,0 +1,146 @@
+        .header{
+            display:flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            height:50px;    
+        }
+        .Front-part{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            width:250px;
+        }
+        .Middle-part{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+        }
+        .Rear-part{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+        }
+        .video-grid{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            column-gap: 30px;
+            row-gap: 40px;
+        }
+        .video-div{ 
+            vertical-align: top;
+            width: 100%;
+        }
+        .video-thumbnail{
+            width: 100%;
+        }
+        .channel-profile{
+            width: 32px;
+        }
+        .search-box{
+            display: block;
+            width: 358px;
+            height: 40px;
+            padding-top: 1px;
+            padding-bottom: 1px;
+            padding-left: 12px;
+            padding-right: 1px;
+            outline: blue;
+            border-style:solid;
+            border-width: 1px;
+            border-top-left-radius: 30px;
+            border-bottom-left-radius: 30px;
+            align-items: center;
+            border-color: skyblue;
+            border-width: 1px;
+        }
+
+        .video-title{
+            font-family: 'Roboto', sans-serif;
+            font-weight: 600;
+            font-size: 14px;
+            width: 300  px;
+            margin-top: 0px;
+        }
+
+        .video-author{
+            font-family: 'Roboto', sans-serif;
+            font-size: 12px;
+            display: inline;
+            margin: 0px;
+        }
+
+        .video-stats{
+            font-family: 'Roboto', sans-serif;
+            font-size: 12px;
+            display: inline;
+            margin: 0px;
+        }
+        .video-description{
+            vertical-align:bottom;
+            display: grid; 
+            grid-template-columns: 50px 300px;
+            margin-top: 10px;
+        }
+        .channel-profile{
+            border-radius: 20px;
+            width: 36px;
+           
+        }
+        .video-preview{
+            margin-bottom: 10px;
+        }
+        .channel-preview{
+            display: grid;
+            grid-template-columns: 50px;
+        }
+        .header-icon{
+            display: block;
+            width: 24px;
+            height: 24px;
+        }
+        .hamburger-menu{
+            margin-right: 20px;
+        }
+        .youtube-logo{
+            display: block;
+            width: 90px;
+            height: 20px;
+        }
+        .notification-icon,
+        .apps-icon,
+        .upload-icon{
+            margin-left: 24px;
+        }
+        .my-channel{
+            height: 32px;
+            margin-left: 24px;
+        }
+        .Search-icon{
+            height: 43.667px;
+            width: 64px;
+            padding:0;
+            border-bottom-right-radius: 30px;
+            border-top-right-radius: 30px;
+            border-color: skyblue;
+            border-width: 1px;
+            color: rgb(8, 8, 105);
+            border-style:solid;
+            font-weight: 400;
+            cursor:pointer;
+            transition:opacity 0.9s; 
+            transition: background-color 0.5s;  
+            vertical-align: top; 
+            transition: padding 1s;
+        }
+        .search-image{
+            width:24px;
+            height:24px;
+            align-items: center;
+            justify-content: center;
+        }
+        .main-body{
+            padding-right: 30px;
+            margin: 0px;
+        }
