@@ -3,30 +3,49 @@
             flex-direction: row;
             justify-content: space-between;
             align-items: center;
-            height:50px;    
+            height:60px;
+            position: fixed;  
+            top:0;
+            left:0;
+            right: 0;
+            background-color: rgb(254, 255, 255);
+            border-bottom-width: 1px;
+            border-bottom-style: solid;
         }
         .Front-part{
-            display: flex;
+            display: flex;  
             flex-direction: row;
-            justify-content: space-between;
             align-items: center;
             width:250px;
+            margin-left: 20px;
+            margin-right: 20px;
         }
         .Middle-part{
             display: flex;
             flex-direction: row;
+            justify-content: center;
             align-items: center;
+            flex:1;
+            flex-shrink: 0;
         }
         .Rear-part{
             display: flex;
             flex-direction: row;
+            justify-content: right;
             align-items: center;
+            width:250px;
+            margin-right: 30px;
         }
         .video-grid{
             display: grid;
-            grid-template-columns: 1fr 1fr 1fr;
-            column-gap: 30px;
-            row-gap: 40px;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            column-gap: 16px;
+            row-gap: 22px;
+            padding-top: 50px;
+            padding-right: 5px;
+            padding-left: 5px;
+            padding-bottom: 5px;
+            padding-
         }
         .video-div{ 
             vertical-align: top;
@@ -40,7 +59,7 @@
         }
         .search-box{
             display: block;
-            width: 358px;
+            width: 0px;
             height: 40px;
             padding-top: 1px;
             padding-bottom: 1px;
@@ -54,13 +73,16 @@
             align-items: center;
             border-color: skyblue;
             border-width: 1px;
+            display: flex;
+            flex:1;
+            max-width: 384px;
+            
         }
 
         .video-title{
             font-family: 'Roboto', sans-serif;
             font-weight: 600;
             font-size: 14px;
-            width: 300  px;
             margin-top: 0px;
         }
 
@@ -141,6 +163,65 @@
             justify-content: center;
         }
         .main-body{
-            padding-right: 30px;
-            margin: 0px;
+            margin-top: 30px;
+            margin-Right: 30px;
+            margin-Bottom: 30px;
+            padding-left: 80px;
+            background-color: aliceblue;
+        }
+        .voice-search{
+            width:24px;
+            height:24px;
+            align-items: center;
+            justify-content: center;
+        }
+        .voice-search-button{
+            margin-left: 10px;
+            height: 43.667px;
+            width: 50px;
+            padding:0;
+            border-radius:  30px;
+            border-color: skyblue;
+            border-width: 1px;
+            color: rgb(8, 8, 105);
+            border-style:solid;
+            font-weight: 400;
+            cursor:pointer;
+            transition:opacity 0.9s; 
+            transition: background-color 0.5s;  
+            vertical-align: top; 
+            transition: padding 1s;
+        }
+
+        .side-bar{
+            position: fixed;
+            background-color: white;
+            display: inline-block;
+            width: 74px;
+            top:60px;
+            left: 0;
+            bottom:0;
+        }
+        .sidebar-buttons{
+            width:74px;
+            height: 72px;
+            border:none;
+            border-color: skyblue;
+            color: rgb(8, 8, 105);
+            cursor:pointer;
+            transition:opacity 0.9s; 
+            transition: background-color 0.5s;  
+            vertical-align: top; 
+            transition: padding 1s;
+            background-color: white;
+        }
+        .sidebar-icons{
+            width:24px;
+            height:24px;
+            align-items: center;
+            justify-content: center;
+        }
+        .main{
+            display: flex;
+            flex-direction: rows;
         }
