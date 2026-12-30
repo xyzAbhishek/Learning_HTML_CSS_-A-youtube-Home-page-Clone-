@@ -1,0 +1,11 @@
+        .main-body{
+            margin-top: 30px;
+            margin-Right: 30px;
+            margin-Bottom: 30px;
+            padding-left: 80px;
+            background-color: rgb(249, 249, 250);
+        }
+        .main{
+            display: flex;
+            flex-direction: rows;
+        }

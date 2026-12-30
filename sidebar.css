@@ -1,0 +1,40 @@
+        .side-bar{
+            position: fixed;
+            background-color: white;
+            display: inline-block;
+            width: 74px;
+            top:60px;
+            left: 0;
+            bottom:0;
+            z-index: 1;
+        }
+        .sidebar-buttons{
+            width:74px;
+            height: 72px;
+            border:none;
+            border-color: skyblue;
+            color: rgb(8, 8, 105);
+            cursor:pointer;
+            transition:opacity 0.9s; 
+            transition: background-color 0.5s;  
+            vertical-align: top; 
+            transition: padding 1s;
+            background-color: white;
+        }
+        .sidebar-icons{
+            width:24px;
+            height:24px;
+            align-items: center;
+            justify-content: center;
+        }
+        .side-bar-icon{
+            position:relative;
+        }
+        .side-bar-icon-name{
+           position: absolute;
+           padding-top: 8px;
+           left: 5px;
+           right: 5px;
+           font-size: 10px;
+           white-space: nowrap;
+        }

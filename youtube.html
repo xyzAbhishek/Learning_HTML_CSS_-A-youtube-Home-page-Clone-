@@ -1,265 +1,288 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Youtube</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://googleapis.com" rel="stylesheet">
-    <link rel="stylesheet" href="Style.css">
-    
-</head>
-<body class = "main-body">
-    
-    <div class = "header">
-        <div class="Front-part"> 
-            <img class="header-icon hamburger-menu" src="icons/hamburger-menu.svg" alt="Menu">
-            <img class="youtube-logo" src="icons/youtube-logo.svg" alt="Youtube-logo">
-        </div>
-        <div class="Middle-part">
-            <input class = "search-box" type="text" placeholder="Search">
-            <button class= "Search-icon"><img class = "search-image" src="/icons/search.svg" alt="Search"></button>
-            <button class="voice-search-button">
-                <img class="voice-search" src="icons/voice-search-icon.svg" alt="voice-search">
-            </button>
-        </div>
-        <div class="Rear-part"> 
-            <img class="header-icon notification-icon" src="/icons//notifications.svg" alt="notifications">
-            <img class="header-icon apps-icon" src="/icons//youtube-apps.svg" alt="apps">
-            <img class="header-icon upload-icon" src="/icons//upload.svg" alt="upload">
-            <img class= "my-channel" src="thumbnails/my-channel.jpeg" alt="my-channel">
-        </div>
-    </div>
-    <div class="main">
-    <div class = side-bar>
-        <div>
-            <button class="sidebar-buttons" ><img class = "sidebar-icons" src="/icons/home.svg" alt="1"></button>
-        </div>
-        <div>
-            <button class="sidebar-buttons"><img class = "sidebar-icons" src="/icons/explore.svg" alt="2"></button>
-        </div>
-        <div>
-            <button class="sidebar-buttons"><img class = "sidebar-icons" src="/icons/subscriptions.svg" alt="3"></button>
-        </div>
-        <div>
-         <button class="sidebar-buttons"><img class = "sidebar-icons" src="/icons/originals.svg" alt="4"></button>
-        </div>
-        <div>
-            <button class="sidebar-buttons"><img class = "sidebar-icons" src="/icons/youtube-music.svg" alt="5"></button>
-        </div>
-        <div>
-            <button class="sidebar-buttons"><img class = "sidebar-icons" src="/icons/library.svg" alt="6"></button>
-        </div>
-    </div>
-    <div class = "video-grid">
-        <div class="video-div">
-            <div class="video-preview">
-                <img class="video-thumbnail" src="thumbnails/thumbnail-1.webp" alt="YouTube video thumbnail 1">
-            </div>
-            <div class = "video-description">
-                <div class = "channel-preview">
-                    <img class="channel-profile" src="thumbnails/channel-1.jpeg" alt="YouTube channel 1 profile">
-                </div>
-                <div class = "video-brief">
-                    <p class="video-title">Talking Tech and AI with Google CEO Sundar Pichai!</p>
-                    <p class="video-author">Marques Brownlee</p>
-                    <br>
-                    <p class="video-stats">3.4M views · 6 months ago</p>
-                </div>
-            </div>
-        </div>
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Youtube</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://googleapis.com" rel="stylesheet">
+        <link rel="stylesheet" href="header.css">
+        <link rel="stylesheet" href="videogrid.css">
+        <link rel="stylesheet" href="sidebar.css">
+        <link rel="stylesheet" href="other.css">
         
-        <div class="video-div">
-            <div class="video-preview">
-                <img class="video-thumbnail" src="thumbnails/thumbnail-2.webp" alt="YouTube video thumbnail 2">
+    </head>
+    <body class = "main-body">
+        
+        <div class = "header">
+            <div class="Front-part"> 
+                <img class="header-icon hamburger-menu" src="icons/hamburger-menu.svg" alt="Menu">
+                <img class="youtube-logo" src="icons/youtube-logo.svg" alt="Youtube-logo">
             </div>
-            <div class = "video-description">
-                <div class = "channel-preview">
-                    <img class="channel-profile" src="thumbnails/channel-2.jpeg" alt="YouTube channel 2 profile">
-                </div>
-                <div class = "video-brief">
-                    <p class="video-title">Try Not To Laugh Challenge #9</p>
-                    <p class="video-author">Markiplier</p>
-                    <br>
-                    <p class="video-stats">19M views · 4 years ago</p>
-                </div>
+            <div class="Middle-part">
+                <input class = "search-box" type="text" placeholder="Search">
+                <button class= "Search-icon"><img class = "search-image" src="icons/search.svg" alt="Search"></button>
+                <button class="voice-search-button">
+                    <img class="voice-search" src="icons/voice-search-icon.svg" alt="voice-search">
+                </button>
             </div>
-        </div>
-
-        <div class="video-div">
-            <div class="video-preview">
-                <img class="video-thumbnail" src="thumbnails/thumbnail-3.webp" alt="YouTube video thumbnail 3">
-            </div>
-            <div class = "video-description">
-                <div class = "channel-preview">
-                    <img class="channel-profile" src="thumbnails/channel-3.jpeg" alt="YouTube channel 3 profile">
-                </div>
-                <div class = "video-brief">
-                    <p class="video-title">Crazy Tik Toks Taken Moments Before DISASTER</p>
-                    <p class="video-author">SSSniperWolf</p>
-                    <br>
-                    <p class="video-stats">12M views · 1 year ago</p>
-                </div>
+            <div class="Rear-part"> 
+                <img class="header-icon notification-icon" src="icons/notifications.svg" alt="notifications">
+                <img class="header-icon apps-icon" src="icons/youtube-apps.svg" alt="apps">
+                <img class="header-icon upload-icon" src="icons/upload.svg" alt="upload">
+                <img class= "my-channel" src="thumbnails/my-channel.jpeg" alt="my-channel">
             </div>
         </div>
-
-        <div class="video-div">
-            <div class="video-preview">
-                <img class="video-thumbnail" src="thumbnails/thumbnail-4.webp" alt="YouTube video thumbnail 4">
+        <div class="main">
+        <div class = side-bar>
+            <div class="side-bar-icon">
+                <button class="sidebar-buttons" >
+                    <img class = "sidebar-icons" src="icons/home.svg" alt="1">
+                    <div class="side-bar-icon-name">Home</div>
+                </button>
             </div>
-            <div class = "video-description">
-                <div class = "channel-preview">
-                    <img class="channel-profile" src="thumbnails/channel-4.jpeg" alt="YouTube channel 4 profile">
-                </div>
-                <div class = "video-brief">
-                    <p class="video-title">The Simplest Math Problem No One Can Solve - Collatz Conjecture</p>
-                    <p class="video-author">Veritasium</p>
-                    <br>
-                    <p class="video-stats">18M views · 4 months ago</p>
-                </div>
+            <div>
+                <button class="sidebar-buttons"><img class = "sidebar-icons" src="icons/explore.svg" alt="2">
+                <div class="side-bar-icon-name">Explore</div></button>
             </div>
-        </div>
-
-        <div class="video-div">
-            <div class="video-preview">
-                <img class="video-thumbnail" src="thumbnails/thumbnail-5.webp" alt="YouTube video thumbnail 5">
+            <div>
+                <button class="sidebar-buttons"><img class = "sidebar-icons" src="icons/subscriptions.svg" alt="3">
+                <div class="side-bar-icon-name">Subscriptions</div></button>
             </div>
-            <div class = "video-description">
-                <div class = "channel-preview">
-                    <img class="channel-profile" src="thumbnails/channel-5.jpeg" alt="YouTube channel 5 profile">
-                </div>
-                <div class = "video-brief">
-                    <p class="video-title">Kadane's Algorithm to Maximum Sum Subarray Problem</p>
-                    <p class="video-author">CS Dojo</p>
-                    <br>
-                    <p class="video-stats">519K views · 5 years ago</p>
-                </div>
+            <div>
+            <button class="sidebar-buttons"><img class = "sidebar-icons" src="icons/originals.svg" alt="4">
+            <div class="side-bar-icon-name">Originals</div></button>
+            </div>
+            <div>
+                <button class="sidebar-buttons"><img class = "sidebar-icons" src="icons/youtube-music.svg" alt="5">
+                <div class="side-bar-icon-name">Youtube Music</div></button>
+            </div>  
+            <div>
+                <button class="sidebar-buttons"><img class = "sidebar-icons" src="icons/library.svg" alt="6">
+                <div class="side-bar-icon-name">Library</div></button>
             </div>
         </div>
+        <div class = "video-grid">
+            <div class="video-div">
+                <div class="video-preview">
+                    <img class="video-thumbnail" src="thumbnails/thumbnail-1.webp" alt="YouTube video thumbnail 1">
+                    <div class="Video-Time">14:20</div> 
+                </div>
+                <div class = "video-description">
+                    <div class = "channel-preview">
+                        <img class="channel-profile" src="thumbnails/channel-1.jpeg" alt="YouTube channel 1 profile">
+                    </div>
+                    <div class = "video-brief">
+                        <p class="video-title">Talking Tech and AI with Google CEO Sundar Pichai!</p>
+                        <p class="video-author">Marques Brownlee</p>
+                        <br>
+                        <p class="video-stats">3.4M views · 6 months ago</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="video-div">
+                <div class="video-preview">
+                    <img class="video-thumbnail" src="thumbnails/thumbnail-2.webp" alt="YouTube video thumbnail 2">
+                    <div class="Video-Time">14:20</div> 
+                </div>
+                <div class = "video-description">
+                    <div class = "channel-preview">
+                        <img class="channel-profile" src="thumbnails/channel-2.jpeg" alt="YouTube channel 2 profile">
+                    </div>
+                    <div class = "video-brief">
+                        <p class="video-title">Try Not To Laugh Challenge #9</p>
+                        <p class="video-author">Markiplier</p>
+                        <br>
+                        <p class="video-stats">19M views · 4 years ago</p>
+                    </div>
+                </div>
+            </div>
 
-        <div class="video-div">
-            <div class="video-preview">
-                <img class="video-thumbnail" src="thumbnails/thumbnail-6.webp" alt="YouTube video thumbnail 6">
-            </div>
-            <div class = "video-description">
-                <div class = "channel-preview">
-                    <img class="channel-profile" src="thumbnails/channel-6.jpeg" alt="YouTube channel 6 profile">
+            <div class="video-div">
+                <div class="video-preview">
+                    <img class="video-thumbnail" src="thumbnails/thumbnail-3.webp" alt="YouTube video thumbnail 3">
+                    <div class="Video-Time">14:20</div> 
                 </div>
-                <div class = "video-brief">
-                    <p class="video-title">Anything You Can Fit In The Circle I’ll Pay For</p>
-                    <p class="video-author">MrBeast</p>
-                    <br>
-                    <p class="video-stats">141M views · 1 year ago</p>
+                <div class = "video-description">
+                    <div class = "channel-preview">
+                        <img class="channel-profile" src="thumbnails/channel-3.jpeg" alt="YouTube channel 3 profile">
+                    </div>
+                    <div class = "video-brief">
+                        <p class="video-title">Crazy Tik Toks Taken Moments Before DISASTER</p>
+                        <p class="video-author">SSSniperWolf</p>
+                        <br>
+                        <p class="video-stats">12M views · 1 year ago</p>
+                    </div>
                 </div>
             </div>
-        </div>
 
-        <div class="video-div">
-            <div class="video-preview">
-                <img class="video-thumbnail" src="thumbnails/thumbnail-7.webp" alt="YouTube video thumbnail 7">
-            </div>
-            <div class = "video-description">
-                <div class = "channel-preview">
-                    <img class="channel-profile" src="thumbnails/channel-7.jpeg" alt="YouTube channel 7 profile">
+            <div class="video-div">
+                <div class="video-preview">
+                    <img class="video-thumbnail" src="thumbnails/thumbnail-4.webp" alt="YouTube video thumbnail 4">
+                    <div class="Video-Time">14:20</div> 
                 </div>
-                <div class = "video-brief">
-                    <p class="video-title">Why Planes Don't Fly Over Tibet</p>
-                    <p class="video-author">RealLifeLore</p>
-                    <br>
-                    <p class="video-stats">6.6M views · 1 year ago</p>
+                <div class = "video-description">
+                    <div class = "channel-preview">
+                        <img class="channel-profile" src="thumbnails/channel-4.jpeg" alt="YouTube channel 4 profile">
+                    </div>
+                    <div class = "video-brief">
+                        <p class="video-title">The Simplest Math Problem No One Can Solve - Collatz Conjecture</p>
+                        <p class="video-author">Veritasium</p>
+                        <br>
+                        <p class="video-stats">18M views · 4 months ago</p>
+                    </div>
                 </div>
             </div>
-        </div>
 
-        <div class="video-div">
-            <div class="video-preview">
-                <img class="video-thumbnail" src="thumbnails/thumbnail-8.webp" alt="YouTube video thumbnail 8">
-            </div>
-            <div class = "video-description">
-                <div class = "channel-preview">
-                    <img class="channel-profile" src="thumbnails/channel-8.jpeg" alt="YouTube channel 8 profile">
+            <div class="video-div">
+                <div class="video-preview">
+                    <img class="video-thumbnail" src="thumbnails/thumbnail-5.webp" alt="YouTube video thumbnail 5">
+                    <div class="Video-Time">14:20</div> 
                 </div>
-                <div class = "video-brief">
-                    <p class="video-title">Inside The World's Biggest Passenger Plane</p>
-                    <p class="video-author">Tech Vision</p>
-                    <br>
-                    <p class="video-stats">3.7M views · 10 months ago</p>
+                <div class = "video-description">
+                    <div class = "channel-preview">
+                        <img class="channel-profile" src="thumbnails/channel-5.jpeg" alt="YouTube channel 5 profile">
+                    </div>
+                    <div class = "video-brief">
+                        <p class="video-title">Kadane's Algorithm to Maximum Sum Subarray Problem</p>
+                        <p class="video-author">CS Dojo</p>
+                        <br>
+                        <p class="video-stats">519K views · 5 years ago</p>
+                    </div>
                 </div>
             </div>
-        </div>
 
-        <div class="video-div">
-            <div class="video-preview">
-                <img class="video-thumbnail" src="thumbnails/thumbnail-9.webp" alt="YouTube video thumbnail 9">
-            </div>
-            <div class = "video-description">
-                <div class = "channel-preview">
-                    <img class="channel-profile" src="thumbnails/channel-9.jpeg" alt="YouTube channel 9 profile">
+            <div class="video-div">
+                <div class="video-preview">
+                    <img class="video-thumbnail" src="thumbnails/thumbnail-6.webp" alt="YouTube video thumbnail 6">
+                    <div class="Video-Time">14:20</div> 
                 </div>
-                <div class = "video-brief">
-                    <p class="video-title">The SECRET to Super Human STRENGTH</p>
-                    <p class="video-author">ThenX</p>
-                    <br>
-                    <p class="video-stats">20M views · 3 year ago</p>
+                <div class = "video-description">
+                    <div class = "channel-preview">
+                        <img class="channel-profile" src="thumbnails/channel-6.jpeg" alt="YouTube channel 6 profile">
+                    </div>
+                    <div class = "video-brief">
+                        <p class="video-title">Anything You Can Fit In The Circle I’ll Pay For</p>
+                        <p class="video-author">MrBeast</p>
+                        <br>
+                        <p class="video-stats">141M views · 1 year ago</p>
+                    </div>
                 </div>
             </div>
-        </div>
 
-        <div class="video-div">
-            <div class="video-preview">
-                <img class="video-thumbnail" src="thumbnails/thumbnail-10.webp" alt="YouTube video thumbnail 10">
-            </div>
-            <div class = "video-description">
-                <div class = "channel-preview">
-                    <img class="channel-profile" src="thumbnails/channel-10.jpeg" alt="YouTube channel 10 profile">
+            <div class="video-div">
+                <div class="video-preview">
+                    <img class="video-thumbnail" src="thumbnails/thumbnail-7.webp" alt="YouTube video thumbnail 7">
+                    <div class="Video-Time">14:20</div> 
                 </div>
-                <div class = "video-brief">
-                    <p class="video-title">How The World's Largest Cruise Ship Makes 30,000 Meals Every Day</p>
-                    <p class="video-author">Business Insider</p>
-                    <br>
-                    <p class="video-stats">14M views · 1 year ago</p>
+                <div class = "video-description">
+                    <div class = "channel-preview">
+                        <img class="channel-profile" src="thumbnails/channel-7.jpeg" alt="YouTube channel 7 profile">
+                    </div>
+                    <div class = "video-brief">
+                        <p class="video-title">Why Planes Don't Fly Over Tibet</p>
+                        <p class="video-author">RealLifeLore</p>
+                        <br>
+                        <p class="video-stats">6.6M views · 1 year ago</p>
+                    </div>
                 </div>
             </div>
-        </div>
 
-        <div class="video-div">
-            <div class="video-preview">
-                <img class="video-thumbnail" src="thumbnails/thumbnail-11.webp" alt="YouTube video thumbnail 11">
-            </div>
-            <div class = "video-description">
-                <div class = "channel-preview">
-                    <img class="channel-profile" src="thumbnails/channel-11.jpeg" alt="YouTube channel 11 profile">
+            <div class="video-div">
+                <div class="video-preview">
+                    <img class="video-thumbnail" src="thumbnails/thumbnail-8.webp" alt="YouTube video thumbnail 8">
+                    <div class="Video-Time">14:20</div> 
                 </div>
-                <div class = "video-brief">
-                    <p class="video-title">Dubai's Crazy Underwater Train and Other Things #Only in Dubai</p>
-                    <p class="video-author">Destination Tips</p>
-                    <br>
-                    <p class="video-stats">3M views · 1 year ago</p>
+                <div class = "video-description">
+                    <div class = "channel-preview">
+                        <img class="channel-profile" src="thumbnails/channel-8.jpeg" alt="YouTube channel 8 profile">
+                    </div>
+                    <div class = "video-brief">
+                        <p class="video-title">Inside The World's Biggest Passenger Plane</p>
+                        <p class="video-author">Tech Vision</p>
+                        <br>
+                        <p class="video-stats">3.7M views · 10 months ago</p>
+                    </div>
                 </div>
             </div>
-        </div>
 
-        <div class="video-div">
-            <div class="video-preview">
-                <img class="video-thumbnail" src="thumbnails/thumbnail-12.webp" alt="YouTube video thumbnail 12">
-            </div>
-            <div class = "video-description">
-                <div class = "channel-preview">
-                    <img class="channel-profile" src="thumbnails/channel-12.jpeg" alt="YouTube channel 12 profile">
+            <div class="video-div">
+                <div class="video-preview">
+                    <img class="video-thumbnail" src="thumbnails/thumbnail-9.webp" alt="YouTube video thumbnail 9">
+                    <div class="Video-Time">13:17</div> 
                 </div>
-                <div class = "video-brief">
-                    <p class="video-title">What would happen if you didn&#39;t drink water? - Mia Nacamulli</p>
-                    <p class="video-author">TED-Ed</p>
-                    <br>
-                    <p class="video-stats">12M views · 5 years ago</p>
+                <div class = "video-description">
+                    <div class = "channel-preview">
+                        <img class="channel-profile" src="thumbnails/channel-9.jpeg" alt="YouTube channel 9 profile">
+                    </div>
+                    <div class = "video-brief">
+                        <p class="video-title">The SECRET to Super Human STRENGTH</p>
+                        <p class="video-author">ThenX</p>
+                        <br>
+                        <p class="video-stats">20M views · 3 year ago</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="video-div">
+                <div class="video-preview">
+                    <img class="video-thumbnail" src="thumbnails/thumbnail-10.webp" alt="YouTube video thumbnail 10">
+                    <div class="Video-Time">7:53</div> 
+                </div>
+                <div class = "video-description">
+                    <div class = "channel-preview">
+                        <img class="channel-profile" src="thumbnails/channel-10.jpeg" alt="YouTube channel 10 profile">
+                    </div>
+                    <div class = "video-brief">
+                        <p class="video-title">How The World's Largest Cruise Ship Makes 30,000 Meals Every Day</p>
+                        <p class="video-author">Business Insider</p>
+                        <br>
+                        <p class="video-stats">14M views · 1 year ago</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="video-div">
+                <div class="video-preview">
+                    <img class="video-thumbnail" src="thumbnails/thumbnail-11.webp" alt="YouTube video thumbnail 11">
+                    <div class="Video-Time">4:10</div> 
+                </div>
+                <div class = "video-description">
+                    <div class = "channel-preview">
+                        <img class="channel-profile" src="thumbnails/channel-11.jpeg" alt="YouTube channel 11 profile">
+                    </div>
+                    <div class = "video-brief">
+                        <p class="video-title">Dubai's Crazy Underwater Train and Other Things #Only in Dubai</p>
+                        <p class="video-author">Destination Tips</p>
+                        <br>
+                        <p class="video-stats">3M views · 1 year ago</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="video-div">
+                <div class="video-preview">
+                    <img class="video-thumbnail" src="thumbnails/thumbnail-12.webp" alt="YouTube video thumbnail 12">
+                    <div class="Video-Time">4:51</div>     
+                </div>
+                <div class = "video-description">
+                    <div class = "channel-preview">
+                        <img class="channel-profile" src="thumbnails/channel-12.jpeg" alt="YouTube channel 12 profile">
+                    </div>
+                    <div class = "video-brief">
+                        <p class="video-title">What would happen if you didn&#39;t drink water? - Mia Nacamulli</p>
+                        <p class="video-author">TED-Ed</p>
+                        <br>
+                        <p class="video-stats">12M views · 5 years ago</p>
+                    </div>
                 </div>
             </div>
         </div>
     </div>
-</div>
-    <!--
-    <img class="channel-profile" src="thumbnails/my-channel.jpeg" alt="My YouTube channel profile">
-    -->
-</body>
-</html>
+        <!--
+        <img class="channel-profile" src="thumbnails/my-channel.jpeg" alt="My YouTube channel profile">
+        -->
+    </body>
+    </html>
